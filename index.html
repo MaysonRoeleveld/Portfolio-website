@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Mayson Roeleveld • Portfolio</title>
+  <meta name="description" content="Portfolio van Mayson Roeleveld – Creatieve Software Developer. Projecten, vaardigheden en contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>💡</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#main">Sla navigatie over</a>
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Terug naar boven">
+        <span class="logo-mark">MR</span>
+        <span class="logo-text">Mayson Roeleveld</span>
+      </a>
+      <nav class="nav" aria-label="Hoofd navigatie">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul id="menu" class="menu">
+          <li><a href="#over">Over</a></li>
+          <li><a href="#vaardigheden">Vaardigheden</a></li>
+          <li><a href="#projecten">Projecten</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Schakel thema" title="Schakel licht/donker">
+        <span class="icon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy" data-reveal>
+          <p class="kicker">Creatieve Software Developer</p>
+          <h1>Hoi, ik ben <span class="gradient">Mayson Roeleveld</span>.</h1>
+          <p class="lead">Ik bouw prettige, snelle en visueel sterke digitale ervaringen. Ik combineer creativiteit met techniek om ideeën tot leven te brengen.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#projecten">Bekijk projecten</a>
+            <a class="btn ghost" href="#contact">Neem contact op</a>
+          </div>
+          <div class="socials">
+            <a class="social" href="https://github.com/MaysonRoeleveld" target="_blank" rel="noopener">GitHub</a>
+            <a class="social" href="https://www.linkedin.com/in/mayson-roeleveld-318a79287/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="social" href="mailto:mayson.roeleveld@gmail.com">E-mail</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="over" class="section">
+      <div class="container two-col">
+        <div class="col" data-reveal>
+          <h2>Over mij</h2>
+          <p>Ik ben Mayson, een creatieve software developer in opleiding. Ik houd van het maken van gebruiksvriendelijke interfaces, sterke visuals en nette, begrijpelijke code. Mijn focus ligt op webontwikkeling: van interactief front-end tot functionele back-end.</p>
+          <p>Ik werk graag met moderne tools en frameworks en ik leer snel nieuwe technologieën als een project daarom vraagt.</p>
+        </div>
+        <div class="col card" data-reveal>
+          <ul class="facts">
+            <li><span>Rol</span><strong>Creatieve Software Developer</strong></li>
+            <li><span>Locatie</span><strong>Nederland</strong></li>
+            <li><span>Status</span><strong>Student (beschikbaar voor stage)</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="vaardigheden" class="section alt">
+      <div class="container">
+        <h2 data-reveal>Vaardigheden</h2>
+        <ul class="skills">
+          <li data-reveal data-skill="html">HTML</li>
+          <li data-reveal data-skill="css">CSS</li>
+          <li data-reveal data-skill="js">JavaScript</li>
+          <li data-reveal data-skill="frontend">Frontend</li>
+          <li data-reveal data-skill="php">Backend & PHP</li>
+          <li data-reveal data-skill="db">Database</li>
+          <li data-reveal data-skill="unity">Unity (basis)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projecten" class="section">
+  <div class="container">
+    <h2 data-reveal>Projecten</h2>
+    <div class="projects">
+      <article class="project-card" data-reveal>
+        <div class="project-media" aria-hidden="true"></div>
+        <div class="project-body">
+          <h3>UI UX Museum</h3>
+          <p>Voor een Creative Coding-project maakte ik een gekke museumwebsite vol UI/UX-elementen en animaties.</p>
+
+
+          <div class="project-actions">
+            <a class="btn primary" href="https://maysonroeleveld.github.io/Museum/">Bekijk project</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal>
+        <div class="project-media1" aria-hidden="true"></div>
+        <div class="project-body">
+          <h3>Portfolio Template</h3>
+          <p>Een herbruikbare template voor portfolio’s met donker/licht thema en nette typografie.</p>
+          <div class="project-actions">
+            <a class="btn primary" href="#">Bekijk project</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal>
+        <div class="project-media2" aria-hidden="true"></div>
+        <div class="project-body">
+          <h3>API Experiments</h3>
+          <p>Experimenten met externe API’s en data visualisatie in de browser.</p>
+          <div class="project-actions">
+            <a class="btn primary" href="#">Bekijk project</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="section alt">
+      <div class="container two-col">
+        <div class="col" data-reveal>
+          <h2>Contact</h2>
+          <p>Interesse in een samenwerking, stage of gewoon even sparren? Stuur gerust een bericht!</p>
+          <ul class="contact-list">
+            <li><span>Mail</span><a href="mailto:mayson.roeleveld@gmail.com">mayson.roeleveld@gmail.com</a></li>
+            <li><span>GitHub</span><a href="https://github.com/your-github" target="_blank" rel="noopener">github.com/your-github</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noopener">linkedin.com/in/your-linkedin</a></li>
+          </ul>
+        </div>
+        <form class="col card contact-form" name="contact" netlify data-reveal>
+          <label>
+            <span>Naam</span>
+            <input type="text" name="name" placeholder="Je naam" required>
+          </label>
+          <label>
+            <span>E-mail</span>
+            <input type="email" name="email" placeholder="naam@voorbeeld.nl" required>
+          </label>
+          <label>
+            <span>Bericht</span>
+            <textarea name="message" rows="5" placeholder="Je bericht..." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Versturen</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Mayson Roeleveld. Alle rechten voorbehouden.</p>
+      <a href="#home" class="to-top">Naar boven ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
